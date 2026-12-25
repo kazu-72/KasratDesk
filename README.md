@@ -1,4 +1,8 @@
-﻿# KasratDesk
+# KasratDesk
+
+**[Download KasratDesk for Windows (.zip)](https://github.com/kazu-72/KasratDesk/releases/latest/download/KasratDesk-Windows-Core.zip)**
+
+Extract the entire ZIP, open the GymManager folder and run `GymManager.exe`. Keep the `_internal` folder beside it. Live biometric sync requires the separate Realtime SDK.
 
 Windows gym management software for memberships, billing, attendance and biometric devices.
 
